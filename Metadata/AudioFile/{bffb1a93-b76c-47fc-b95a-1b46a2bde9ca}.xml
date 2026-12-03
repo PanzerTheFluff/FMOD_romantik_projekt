@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{bffb1a93-b76c-47fc-b95a-1b46a2bde9ca}">
+		<property name="assetPath">
+			<value>Zon 5 Harbour demo.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>99.631020408163266</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{507c3d24-eccd-472b-a34e-86de99f84a94}</destination>
+		</relationship>
+	</object>
+</objects>

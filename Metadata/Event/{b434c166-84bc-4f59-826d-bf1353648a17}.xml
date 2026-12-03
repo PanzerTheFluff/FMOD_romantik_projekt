@@ -5,7 +5,7 @@
 			<value>Boss musik</value>
 		</property>
 		<property name="outputFormat">
-			<value>0</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{56de89b1-93b2-4b12-849f-88fb9bd473d0}</destination>
@@ -59,11 +59,17 @@
 	<object class="EventAutomatableProperties" id="{ddcba6ff-855f-48ae-96e9-ff2523d016c1}" />
 	<object class="MarkerTrack" id="{c8dc5d33-73e8-4aeb-9c46-70ec4c56756e}" />
 	<object class="GroupTrack" id="{c9eb7e16-1443-4f67-aa74-801bca8e88b3}">
+		<relationship name="modules">
+			<destination>{c49863ed-07c8-42e9-8d3d-7623aae97f64}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{5db041d9-4ab0-46e2-9b65-3006f3ef0f7d}</destination>
 		</relationship>
 	</object>
 	<object class="Timeline" id="{54d7f9c0-6251-46e2-9ac5-45fae8ca38db}">
+		<relationship name="modules">
+			<destination>{c49863ed-07c8-42e9-8d3d-7623aae97f64}</destination>
+		</relationship>
 		<relationship name="markers">
 			<destination>{9371f027-4714-4517-8f0b-f6fec9765844}</destination>
 		</relationship>
@@ -85,6 +91,14 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{c267701e-70fa-4ce4-9d98-a4addd3e4ac4}" />
+	<object class="SingleSound" id="{c49863ed-07c8-42e9-8d3d-7623aae97f64}">
+		<property name="length">
+			<value>46.132244897959183</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{58d05fce-2f95-470e-bfff-a2178aeba9e0}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{5db041d9-4ab0-46e2-9b65-3006f3ef0f7d}">
 		<property name="name">
 			<value>Audio 1</value>

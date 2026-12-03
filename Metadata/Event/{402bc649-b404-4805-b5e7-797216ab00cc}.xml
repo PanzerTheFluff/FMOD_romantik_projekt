@@ -5,7 +5,7 @@
 			<value>Harbour musik</value>
 		</property>
 		<property name="outputFormat">
-			<value>0</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{56de89b1-93b2-4b12-849f-88fb9bd473d0}</destination>
@@ -59,11 +59,17 @@
 	<object class="EventAutomatableProperties" id="{d5214561-2839-4294-9713-481743227097}" />
 	<object class="MarkerTrack" id="{f9d79c82-b308-41df-9e0c-32400848b8ee}" />
 	<object class="GroupTrack" id="{f5bc61f2-cb4c-465a-8ac7-2a682ab47c8a}">
+		<relationship name="modules">
+			<destination>{539163a8-4f5f-473d-86a3-6e9a4bf88f85}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{079da516-a8dc-4e5f-bf4a-32c78950ed54}</destination>
 		</relationship>
 	</object>
 	<object class="Timeline" id="{a6d0cdc8-cca9-4924-b453-7d32396a5383}">
+		<relationship name="modules">
+			<destination>{539163a8-4f5f-473d-86a3-6e9a4bf88f85}</destination>
+		</relationship>
 		<relationship name="markers">
 			<destination>{17f091e8-cf2b-4c14-b1e3-a3b9672d3416}</destination>
 		</relationship>
@@ -85,6 +91,14 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{68342ede-9109-4da2-82d6-c754d3995d74}" />
+	<object class="SingleSound" id="{539163a8-4f5f-473d-86a3-6e9a4bf88f85}">
+		<property name="length">
+			<value>99.631020408163266</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{bffb1a93-b76c-47fc-b95a-1b46a2bde9ca}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{079da516-a8dc-4e5f-bf4a-32c78950ed54}">
 		<property name="name">
 			<value>Audio 1</value>

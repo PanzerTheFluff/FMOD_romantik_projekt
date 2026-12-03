@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{58d05fce-2f95-470e-bfff-a2178aeba9e0}">
+		<property name="assetPath">
+			<value>boss musik romantik (demo).mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>46.132244897959183</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{507c3d24-eccd-472b-a34e-86de99f84a94}</destination>
+		</relationship>
+	</object>
+</objects>
